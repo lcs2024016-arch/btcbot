@@ -73,3 +73,6 @@ time,session,kind,dir,p,cut,ml_pass,taken_ml,taken_base
 2026-11-19 13:05:00+00:00,New York,normal long,1,0.4574,0.4448,True,True,True
 2026-11-20 09:55:00+00:00,London,normal short,-1,0.338,0.4448,False,False,True
 2026-11-20 16:15:00+00:00,New York,normal short,-1,0.4102,0.4448,False,False,False
+2026-12-03 08:25:00+00:00,London,normal short,-1,0.4409,0.4416,False,False,True
+2026-12-03 11:05:00+00:00,London,normal short,-1,0.4822,0.4416,True,False,False
+2026-12-03 11:20:00+00:00,London,normal short,-1,0.3501,0.4416,False,False,True

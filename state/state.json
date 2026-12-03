@@ -1,7 +1,7 @@
 {
- "last_bar": "2026-12-02 12:25:00+00:00",
+ "last_bar": "2026-12-03 11:35:00+00:00",
  "source": "delta:BTCUSD",
- "updated": "2026-12-02 12:30:06",
+ "updated": "2026-12-03 11:40:02",
  "accounts": {
   "ml": {
    "pos": null,
@@ -12,8 +12,8 @@
   "base": {
    "pos": null,
    "pending": null,
-   "equity": 1548.3649999999996,
-   "equity_live": 1540.5450000000005
+   "equity": 1587.6774999999996,
+   "equity_live": 1573.7375000000006
   }
  },
  "shadows": []
