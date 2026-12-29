@@ -5,7 +5,7 @@ Paper-trading forward test of the **"9/15 EMA Scalper Strategy v3"** (TradingVie
 highest-probability 35% of signals. Runs automatically on GitHub Actions and rewrites this page after
 every trade.
 
-**Mode:** paper trading · **Last update:** 25 Dec 2026, 23:00 IST · **Data:** delta:BTCUSD · **Model:** trained 2026-12-01, cut p ≥ 0.442 · **Open positions:** none
+**Mode:** paper trading · **Last update:** 29 Dec 2026, 22:20 IST · **Data:** delta:BTCUSD · **Model:** trained 2026-12-01, cut p ≥ 0.442 · **Open positions:** none
 
 > ⚠️ Paper trading only. No orders are sent to any exchange. Past and simulated results do not
 > guarantee future returns. Read [Limitations](#limitations) before trusting any number here.
@@ -28,12 +28,12 @@ fee-free rule (closed within 30 minutes).
 
 ## Forward test
 
-Paper trading since **30 Sep 2026, 14:25 IST** · last trade closed 24 Dec 2026, 21:50 IST · start capital ₹1,500 per account
+Paper trading since **30 Sep 2026, 14:25 IST** · last trade closed 29 Dec 2026, 22:15 IST · start capital ₹1,500 per account
 
 | Account | Trades | Win rate | Avg R | Profit factor | P&L | Equity | Max DD | Avg R @ live prices | P&L @ live prices |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ML filter (top 35%) | 19 | 57.9% | +0.25R | 1.78 | +₹87.76 | ₹1,587.76 | 2.7% | +0.28R | +₹16.15 |
-| No ML (Pine rules) | 77 | 46.8% | +0.10R | 1.21 | +₹166.39 | ₹1,666.39 | 5.9% | +0.30R | +₹113.05 |
+| ML filter (top 35%) | 20 | 55.0% | +0.19R | 1.53 | +₹76.75 | ₹1,576.76 | 2.7% | +0.11R | +₹5.52 |
+| No ML (Pine rules) | 78 | 46.2% | +0.09R | 1.18 | +₹155.38 | ₹1,655.38 | 5.9% | +0.24R | +₹102.42 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/forward_equity_dark.svg">
@@ -50,7 +50,7 @@ Paper trading since **30 Sep 2026, 14:25 IST** · last trade closed 24 Dec 2026,
 | Session | Trades | Win rate | Avg R | Profit factor | P&L | Equity* | Max DD* |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | London (13:30–17:30 IST) | 6 | 83.3% | +0.71R | 14.62 | +₹55.84 | ₹1,555.85 | 0.3% |
-| New York (18:30–22:30 IST) | 13 | 46.2% | +0.05R | 1.10 | +₹31.92 | ₹1,531.92 | 2.7% |
+| New York (18:30–22:30 IST) | 14 | 42.9% | -0.03R | 0.94 | +₹20.91 | ₹1,520.91 | 2.7% |
 
 <sub>* as if the session were traded on its own</sub>
 
@@ -58,16 +58,17 @@ Paper trading since **30 Sep 2026, 14:25 IST** · last trade closed 24 Dec 2026,
 
 | Measure | Value |
 | --- | ---: |
-| Trades with live quotes | 6 |
-| Avg entry cost vs 5m open | $-2.42 per BTC (-0.32 bp) |
-| Avg stop slippage | $+13.75 per BTC |
-| Avg decision delay after bar close | 3.0 s |
-| Avg R: candle model → live prices | +0.30R → +0.28R |
+| Trades with live quotes | 7 |
+| Avg entry cost vs 5m open | $-2.00 per BTC (-0.28 bp) |
+| Avg stop slippage | $+7.50 per BTC |
+| Avg decision delay after bar close | 3.1 s |
+| Avg R: candle model → live prices | +0.12R → +0.11R |
 
 #### Latest trades (ML account)
 
 | Entry (IST) | Session | Side | Type | p(win) | Lots | Entry | Stop | TP | Exit | Exit reason | R | P&L | R @ live |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 29 Dec 2026, 22:10 | New York | Short | normal | 0.44 | 1 | 48,059.5 | 48,189.0 | 47,799.5 | 48,189.0 | stop | -0.99R | -₹11.01 | -0.96R |
 | 24 Dec 2026, 19:05 | New York | Long | FVG | 0.45 | 2 | 48,567.5 | 48,457.5 | 48,736.0 | 48,557.0 | time exit | -0.11R | -₹1.78 | – |
 | 22 Dec 2026, 20:35 | New York | Long | FVG | 0.46 | 2 | 45,415.5 | 45,321.0 | 45,559.0 | 45,559.0 | target | +1.79R | +₹24.40 | +1.78R |
 | 19 Nov 2026, 18:40 | New York | Long | normal | 0.46 | 1 | 63,893.5 | 63,767.0 | 64,131.0 | 63,767.0 | stop | -1.04R | -₹10.75 | – |
