@@ -5,7 +5,7 @@ Paper-trading forward test of the **"9/15 EMA Scalper Strategy v3"** (TradingVie
 highest-probability 35% of signals. Runs automatically on GitHub Actions and rewrites this page after
 every trade.
 
-**Mode:** paper trading · **Last update:** 31 Dec 2026, 23:00 IST · **Data:** delta:BTCUSD · **Model:** trained 2026-12-01, cut p ≥ 0.442 · **Open positions:** none
+**Mode:** paper trading · **Last update:** 31 Dec 2026, 23:00 IST · **Data:** delta:BTCUSD · **Model:** trained 2027-01-01, cut p ≥ 0.444 · **Open positions:** none
 
 > ⚠️ Paper trading only. No orders are sent to any exchange. Past and simulated results do not
 > guarantee future returns. Read [Limitations](#limitations) before trusting any number here.
@@ -92,14 +92,14 @@ Paper trading since **30 Sep 2026, 14:25 IST** · last trade closed 31 Dec 2026,
 
 ## Backtest reference (what the forward test should look like)
 
-Walk-forward 2021-01 → 2026-11: the model is retrained every month on past data only and scores the next month. Out-of-sample AUC 0.589 (since 2024: 0.586). Same fills as the bot's candle model, zero slippage, whole Delta contracts from ₹1,500.
+Walk-forward 2021-01 → 2026-12: the model is retrained every month on past data only and scores the next month. Out-of-sample AUC 0.586 (since 2024: 0.581). Same fills as the bot's candle model, zero slippage, whole Delta contracts from ₹1,500.
 
 | Backtest | Trades | Per month | Win rate | Avg R | Profit factor | ₹1,500 → | Max DD |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ML filter (top 35%), Jan 2024 → | 538 | 15 | 52.6% | +0.11R | 1.22 | ₹2,887 | 12.4% |
-| No ML (Pine rules), Jan 2024 → | 1471 | 42 | 43.7% | +0.05R | 1.09 | ₹2,907 | 25.9% |
-| ML filter (top 35%), Jan 2021 → | 1052 | 15 | 53.8% | +0.16R | 1.34 | ₹4,731 | 15.2% |
-| No ML (Pine rules), Jan 2021 → | 2974 | 42 | 44.5% | +0.09R | 1.17 | ₹10,716 | 34.2% |
+| ML filter (top 35%), Jan 2024 → | 554 | 15 | 52.2% | +0.10R | 1.21 | ₹2,799 | 12.4% |
+| No ML (Pine rules), Jan 2024 → | 1504 | 42 | 43.9% | +0.05R | 1.10 | ₹3,168 | 25.9% |
+| ML filter (top 35%), Jan 2021 → | 1068 | 15 | 53.6% | +0.15R | 1.33 | ₹4,637 | 15.2% |
+| No ML (Pine rules), Jan 2021 → | 3007 | 42 | 44.6% | +0.09R | 1.17 | ₹12,097 | 34.2% |
 
 | Year | ML avg R | ML win rate | No-ML avg R | No-ML win rate |
 | --- | ---: | ---: | ---: | ---: |
@@ -108,7 +108,7 @@ Walk-forward 2021-01 → 2026-11: the model is retrained every month on past dat
 | 2023 | +0.12R | 50.3% | +0.06R | 41.8% |
 | 2024 | +0.13R | 52.5% | +0.10R | 45.3% |
 | 2025 | -0.04R | 48.3% | -0.06R | 40.4% |
-| 2026 | +0.23R | 57.1% | +0.09R | 45.1% |
+| 2026 | +0.20R | 55.4% | +0.11R | 45.7% |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/backtest_equity_dark.svg">
