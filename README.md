@@ -5,7 +5,7 @@ Paper-trading forward test of the **"9/15 EMA Scalper Strategy v3"** (TradingVie
 highest-probability 35% of signals. Runs automatically on GitHub Actions and rewrites this page after
 every trade.
 
-**Mode:** paper trading · **Last update:** 01 Jan 2027, 21:30 IST · **Data:** delta:BTCUSD · **Model:** trained 2027-01-01, cut p ≥ 0.444 · **Open positions:** none
+**Mode:** paper trading · **Last update:** 01 Jan 2027, 23:00 IST · **Data:** delta:BTCUSD · **Model:** trained 2027-01-01, cut p ≥ 0.444 · **Open positions:** none
 
 > ⚠️ Paper trading only. No orders are sent to any exchange. Past and simulated results do not
 > guarantee future returns. Read [Limitations](#limitations) before trusting any number here.
